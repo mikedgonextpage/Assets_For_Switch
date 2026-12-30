@@ -234,7 +234,7 @@
       <OperatorType>com.enfocus.operator.constant</OperatorType>
       <GUID>18</GUID>
       <OperatorData>
-        <Value>Total Varibale Letter: [Metadata.Text:Dataset=&quot;Manifest&quot;,Model=&quot;JSON&quot;,Path=&quot;/RecordCount&quot;]</Value>
+        <Value>Total Variable Letters: [Job.PrivateData:Key=&quot;CoverLetterQty&quot;]</Value>
         <ValueType>String</ValueType>
       </OperatorData>
       <OperatorVersion>1</OperatorVersion>
@@ -260,7 +260,7 @@
       <OperatorType>com.enfocus.operator.constant</OperatorType>
       <GUID>21</GUID>
       <OperatorData>
-        <Value>Total F0003-2009 - PERC Brochures: [Metadata.Text:Dataset=&quot;Manifest&quot;,Model=&quot;JSON&quot;,Path=&quot;/RecordCount&quot;]</Value>
+        <Value>Total [Job.PrivateData:Key=&quot;CoverBrochureItemID&quot;] - PERC Brochures: [Job.PrivateData:Key=&quot;CoverMailQty&quot;]</Value>
         <ValueType>String</ValueType>
       </OperatorData>
       <OperatorVersion>1</OperatorVersion>
@@ -286,7 +286,7 @@
       <OperatorType>com.enfocus.operator.constant</OperatorType>
       <GUID>24</GUID>
       <OperatorData>
-        <Value>Total F0003-2010 - MSA: [Metadata.Text:Dataset=&quot;Manifest&quot;,Model=&quot;JSON&quot;,Path=&quot;/FGQty&quot;]</Value>
+        <Value>Total F0003-2010 - MSA: [Job.PrivateData:Key=&quot;CoverMSAQty&quot;]</Value>
         <ValueType>String</ValueType>
       </OperatorData>
       <OperatorVersion>1</OperatorVersion>
@@ -312,7 +312,7 @@
       <OperatorType>com.enfocus.operator.constant</OperatorType>
       <GUID>27</GUID>
       <OperatorData>
-        <Value>Total F0003-2011 - OE:  [Metadata.Text:Dataset=&quot;Manifest&quot;,Model=&quot;JSON&quot;,Path=&quot;/RecordCount&quot;]</Value>
+        <Value>Total [Job.PrivateData:Key=&quot;CoverEnvelopeItemID&quot;] - OE: [Job.PrivateData:Key=&quot;CoverMailQty&quot;]</Value>
         <ValueType>String</ValueType>
       </OperatorData>
       <OperatorVersion>1</OperatorVersion>
